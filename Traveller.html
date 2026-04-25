@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <center>
+      <hr />
+
+      <table id="myTable" border="1" style="width: 400px; border-color: coral">
+        <thead>
+          <h2>Traveller Table</h2>
+          <hr />
+          <input type="button" value="Add Traveler" onclick="addTraveller()" />
+          <hr />
+          <tr>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Age</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </center>
+
+    <script>
+      function addTraveller() {
+        var row = `<tr>
+                        <td>
+                        <input type="text" />
+                        </td>
+                        <td>
+                        <input type="text" />
+                        </td>
+                        <td>
+                        <input type="number" />
+                        </td>
+                        </tr>`;
+
+        document.getElementById("tableBody").innerHTML += row;
+      }
+    </script>
+  </body>
+</html>

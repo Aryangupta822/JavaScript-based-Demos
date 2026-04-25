@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Demo4</title>
+  </head>
+  <body>
+    <div
+      id="myDiv2"
+      style="
+        height: 200px;
+        width: 200px;
+        background-color: cadetblue;
+        position: absolute;
+        left: 0px;
+        top: 50px;
+      "
+    ></div>
+    <div
+      id="myDiv"
+      style="
+        height: 100px;
+        width: 100px;
+        background-color: red;
+        position: absolute;
+        left: 0px;
+        top: 50px;
+      "
+    ></div>
+    <input type="button" id="btn" onclick="f1()" value="Click Me!" />
+    <script>
+      var leftCounter = 0;
+      function f1() {
+        var reftoleft = document.getElementById("myDiv");
+        reftoleft.style.left = leftCounter + "px";
+        leftCounter = leftCounter + 10;
+      }
+    </script>
+  </body>
+</html>

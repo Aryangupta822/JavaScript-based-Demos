@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>CArRacingGame</title>
+  </head>
+  <body>
+    <img
+      id="carMove"
+      src="car.png"
+      style="left: 0px; position: absolute; top: 30px"
+      height="70px"
+      width="70px"
+    />
+
+    <div
+      id="Track"
+      style="
+        height: 50px;
+        width: 100%;
+        position: absolute;
+        left: 0px;
+        top: 100px;
+
+        background-color: black;
+      "
+    ></div>
+    <input type="button" id="btn" value="Forward" onclick="Forward()" />
+    <input type="button" id="btn" value="reverse" onclick="reverse()" />
+    <script>
+      var leftCount = 0;
+      var refToMoveright = document.getElementById("carMove");
+
+      function Forward() {
+        leftCount += 10;
+        refToMoveright.style.left = leftCount + "px";
+      }
+      function reverse() {
+        leftCount -= 10;
+        refToMoveright.style.left = leftCount + "px";
+      }
+    </script>
+  </body>
+</html>
